@@ -1,0 +1,96 @@
+/*body{
+    display: flex;
+    background: gray;
+    align-items: center;
+}
+
+.esas{
+    position: relative;
+    width: 500px;
+    height: 500px;
+}
+
+.yasil{
+    width: 150px;
+    height: 150px;
+    background-color: green;
+    position: absolute;
+    z-index: 2;
+
+}
+
+.mavi{
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    position: absolute;
+    z-index: 2;
+    left: 160px;
+
+}
+
+.sari{
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    position: absolute;
+    z-index: 3;
+    top: 75px;
+    left: 75px;
+   
+
+}
+
+.qirmizi{
+    width: 150px;
+    height: 150px;
+    background: red;
+    position: absolute;
+    z-index: 3;
+    top: 75px;
+    left: 235px;
+
+
+}*/
+body {
+    font-family: Arial;
+    background: white;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 50px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card h3 {
+    margin: 5px 0;
+}
+
+.card h2 {
+    color: green;
+    font-weight: bold;
+}
+
+.card button {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
